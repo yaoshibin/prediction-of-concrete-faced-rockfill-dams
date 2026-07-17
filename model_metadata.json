@@ -1,0 +1,59 @@
+{
+  "title": "Prediction of Concrete-Faced Rockfill Dams",
+  "feature_names": [
+    "H",
+    "SF",
+    "e",
+    "MP",
+    "IRS_M-MH",
+    "IRS_MH-VH",
+    "IRS_VH",
+    "Fc_G",
+    "Fc_R",
+    "Fc_R-G"
+  ],
+  "models": {
+    "rf": {
+      "file": "models/rf_model.joblib",
+      "class_name": "sklearn.ensemble.RandomForestRegressor",
+      "hyperparameters": {
+        "bootstrap": true,
+        "criterion": "squared_error",
+        "max_depth": 10,
+        "min_samples_split": 7,
+        "n_estimators": 86,
+        "n_jobs": -1,
+        "random_state": 42
+      }
+    },
+    "xgb": {
+      "file": "models/xgb_model.joblib",
+      "class_name": "xgboost.sklearn.XGBRegressor",
+      "hyperparameters": {
+        "learning_rate": 0.13,
+        "max_depth": 3,
+        "n_estimators": 150,
+        "objective": "reg:squarederror",
+        "random_state": 42,
+        "subsample": 0.9
+      }
+    },
+    "lgbm": {
+      "file": "models/lgbm_model.joblib",
+      "class_name": "lightgbm.sklearn.LGBMRegressor",
+      "hyperparameters": {
+        "boosting_type": "gbdt",
+        "colsample_bytree": 1.0,
+        "learning_rate": 0.13,
+        "n_estimators": 129,
+        "n_jobs": -1,
+        "num_leaves": 29,
+        "random_state": 42,
+        "reg_lambda": 39.0,
+        "subsample": 0.77,
+        "verbosity": -1
+      }
+    }
+  }
+}
+

@@ -1,0 +1,5 @@
+We thank the reviewer for this constructive suggestion. In response, we have made the trained machine learning models publicly accessible in a GitHub repository, together with detailed instructions for their use. Specifically, the repository now includes the trained `Joblib` model files for the Random Forest, XGBoost, and LightGBM models, a command-line prediction script, a Streamlit-based interactive application, a sample input file, and a metadata file summarizing the required input features and key hyperparameter settings.
+
+Because the original dataset contains non-public material and cannot be openly released, we are unable to share the raw database. Nevertheless, to improve reproducibility and practical usability, readers can directly use the trained models for prediction by preparing input variables according to the feature definitions and encoding rules described in the manuscript. We have also added the GitHub link in the revised manuscript so that readers can access the trained models and instructions easily.
+
+If needed, this response can be accompanied by the repository URL in the revised submission.
